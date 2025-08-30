@@ -1,1 +1,1 @@
-# Sampath-Kumar.github.io
+# SampathKumar.github.io
